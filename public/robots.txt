@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vasudevhumanityfoundation.com/sitemap.xml
